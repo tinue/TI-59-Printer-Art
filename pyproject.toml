@@ -1,0 +1,24 @@
+[project]
+name = "ti59-printer-art"
+version = "0.1.0"
+description = "Fit line drawings to TI-59 printer-interrupt pictures"
+readme = "README.md"
+license = "GPL-3.0-or-later"
+license-files = ["LICENSE"]
+authors = [
+    { name = "Martin Erzberger", email = "martin@erzberger.ch" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.5.4",
+    "pillow>=13.0.0",
+    "scipy>=1.18.1",
+]
+
+[project.scripts]
+ti59-printer-art = "ti59_printer_art:main"
+ti59-printer-art-run = "ti59_printer_art.emulate:main"
+
+[build-system]
+requires = ["uv_build>=0.13.5,<0.14.0"]
+build-backend = "uv_build"

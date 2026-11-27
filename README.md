@@ -23,7 +23,7 @@ without any extra cards.
 You need [uv](https://docs.astral.sh/uv/). It installs Python (3.12 or newer works) and the
 dependencies on first run.
 
-    git clone https://github.com/tinue/ti59-printer-art.git
+    git clone https://github.com/tinue/TI-59-Printer-Art.git
     cd ti59-printer-art
     uv run examples/make_samples.py                                # redraw the examples
     uv run ti59-printer-art examples/sailboat.png --max-chunks --ti59
@@ -143,7 +143,7 @@ listing shows memory before the Ins, as in printer-interrupt.ti59.
     uv run ti59-printer-art drawing.png --emulate
     uv run ti59-printer-art-run any.ti59          # draw what a file prints
 
-Both need a Calc-U-59 checkout, either in `$CALC_U_59` or in `../Calc-U-59`.
+Both need a Calc-U-59 checkout, either in `$CALC_U_59` or in `~/Development/calc-u/Calc-U-59`.
 They run the file headless with its `tools/agentic/ti59file.py` and draw the
 printer's code lines with the number of rows each one printed. That script
 doesn't read `CARD:` blocks or `InsertCard:` yet, so `emulate.py` builds the

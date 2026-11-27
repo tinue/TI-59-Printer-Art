@@ -1,6 +1,6 @@
 """Run a .ti59 file in the Calc-U-59 emulator (headless) and get its printout.
 
-Needs a Calc-U-59 checkout: $CALC_U_59, or ../Calc-U-59 next to this repo.
+Needs a Calc-U-59 checkout: $CALC_U_59, or ~/Development/calc-u/Calc-U-59.
 Its tools/agentic/ti59file.py loads and runs the file, tools/headless/ the
 unmodified emulator core. ti59file.py doesn't know CARD blocks or
 InsertCard: yet, so run() takes them out and feeds the cards itself."""
@@ -15,7 +15,7 @@ from pathlib import Path
 
 
 def calc_u_59_dir():
-    return Path(os.environ.get("CALC_U_59", Path(__file__).resolve().parents[3] / "Calc-U-59"))
+    return Path(os.environ.get("CALC_U_59", Path(__file__).resolve().parents[5] / "calc-u" / "Calc-U-59"))
 
 
 def cards_of(text):
